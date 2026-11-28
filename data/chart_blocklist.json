@@ -5729,6 +5729,18 @@
       "sources": [
         "GAME_PUZZLE"
       ]
+    },
+    "com.TownSoft.LostWorld2": {
+      "first_seen": "2026-11-28",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.bigcool.survival.zombieshooter": {
+      "first_seen": "2026-11-28",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
