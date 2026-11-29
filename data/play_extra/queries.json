@@ -567,7 +567,8 @@
     "lift the platform puzzle levels",
     "tilt puzzle levels",
     "burn puzzle levels",
-    "conveyor puzzle levels"
+    "conveyor puzzle levels",
+    "gear mesh puzzle levels"
   ],
   "pending": []
 }
