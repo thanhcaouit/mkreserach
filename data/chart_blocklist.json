@@ -5760,6 +5760,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.superking.parchisi.star": {
+      "first_seen": "2026-11-30",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
