@@ -5766,6 +5766,18 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.gameduell.skat.treff.kartenspiel": {
+      "first_seen": "2026-11-30",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.miniclip.ludo": {
+      "first_seen": "2026-11-30",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
