@@ -5747,6 +5747,18 @@
       "sources": [
         "GAME_PUZZLE"
       ]
+    },
+    "com.jc.storytile": {
+      "first_seen": "2026-11-30",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.rockstargames.gtasa.de": {
+      "first_seen": "2026-11-30",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
