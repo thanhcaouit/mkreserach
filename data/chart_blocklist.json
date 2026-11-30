@@ -5595,7 +5595,8 @@
     "com.blockblast.lite": {
       "first_seen": "2026-11-25",
       "sources": [
-        "GAME_PUZZLE"
+        "GAME_PUZZLE",
+        "GAME"
       ]
     },
     "com.chucklefish.stardewvalley": {
