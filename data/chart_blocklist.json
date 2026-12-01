@@ -5796,6 +5796,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.snapbreak.strangercases": {
+      "first_seen": "2026-12-01",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
