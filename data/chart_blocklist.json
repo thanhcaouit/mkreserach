@@ -5790,6 +5790,12 @@
       "sources": [
         "GAME_PUZZLE"
       ]
+    },
+    "com.napoleon.strategy.war.games": {
+      "first_seen": "2026-12-01",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
