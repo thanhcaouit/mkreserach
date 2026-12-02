@@ -5820,6 +5820,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.kiwifun.game.android.screw.master": {
+      "first_seen": "2026-12-02",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
