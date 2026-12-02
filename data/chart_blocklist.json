@@ -5832,6 +5832,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.sinyee.babybus.village": {
+      "first_seen": "2026-12-02",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
