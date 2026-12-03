@@ -5838,6 +5838,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.cookapps.wonder.merge.dragon.magic.evolution.merging.wondermerge": {
+      "first_seen": "2026-12-03",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
