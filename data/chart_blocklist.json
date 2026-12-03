@@ -5880,6 +5880,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.antiherostudios.misfitzgame": {
+      "first_seen": "2026-12-03",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
