@@ -5893,6 +5893,30 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.infiniti.game.puzzle.arrows.amazeescape": {
+      "first_seen": "2026-12-03",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.sohi.cozygrid.gp": {
+      "first_seen": "2026-12-03",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.hg.zombiesurvival.android": {
+      "first_seen": "2026-12-03",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "piano.game.kpop.music.tiles": {
+      "first_seen": "2026-12-03",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
