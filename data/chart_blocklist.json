@@ -5788,7 +5788,8 @@
     "com.loop.packedloop": {
       "first_seen": "2026-12-01",
       "sources": [
-        "GAME_PUZZLE"
+        "GAME_PUZZLE",
+        "GAME"
       ]
     },
     "com.napoleon.strategy.war.games": {
@@ -5882,6 +5883,12 @@
       ]
     },
     "com.antiherostudios.misfitzgame": {
+      "first_seen": "2026-12-03",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.madovergames.BubbleShooterGames": {
       "first_seen": "2026-12-03",
       "sources": [
         "GAME"
