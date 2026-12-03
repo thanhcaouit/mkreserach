@@ -5850,6 +5850,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.monstronauts.potionpunch2": {
+      "first_seen": "2026-12-03",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
