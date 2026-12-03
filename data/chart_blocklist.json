@@ -5844,6 +5844,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.tocaboca.tocakitchen2": {
+      "first_seen": "2026-12-03",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
