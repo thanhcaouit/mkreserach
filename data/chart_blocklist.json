@@ -5856,6 +5856,30 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.sega.FootballClubChampions": {
+      "first_seen": "2026-12-03",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.boombitgames.Dartsy": {
+      "first_seen": "2026-12-03",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.pikpok.br.play": {
+      "first_seen": "2026-12-03",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "jp.konami.wecc": {
+      "first_seen": "2026-12-03",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
