@@ -5977,6 +5977,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.blizzard.wtcg.hearthstone": {
+      "first_seen": "2026-12-04",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
