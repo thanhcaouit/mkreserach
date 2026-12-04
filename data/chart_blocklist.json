@@ -5935,6 +5935,36 @@
       "sources": [
         "GAME"
       ]
+    },
+    "hitzone.anima.spirit.guardians": {
+      "first_seen": "2026-12-04",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.abi.foodpop": {
+      "first_seen": "2026-12-04",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "io.fusegames.yarnflow": {
+      "first_seen": "2026-12-04",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.koropets.retrolife": {
+      "first_seen": "2026-12-04",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "jp.goodsmile.revenge": {
+      "first_seen": "2026-12-04",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
