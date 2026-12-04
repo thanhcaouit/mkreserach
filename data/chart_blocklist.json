@@ -5965,6 +5965,18 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.joltrix.kalliu.asmr.slime.diy.squish.paint.color": {
+      "first_seen": "2026-12-04",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.legend.of.destined.dark.myth": {
+      "first_seen": "2026-12-04",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
