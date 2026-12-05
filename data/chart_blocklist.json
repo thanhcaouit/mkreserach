@@ -6037,6 +6037,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.klab.captain283.global": {
+      "first_seen": "2026-12-05",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
