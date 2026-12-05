@@ -6013,6 +6013,30 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.dream.resort.candy.match.mania.gp": {
+      "first_seen": "2026-12-05",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.outplayentertainment.mysterymatch": {
+      "first_seen": "2026-12-05",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "linkdesks.oceanmatch": {
+      "first_seen": "2026-12-05",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.vm3.global": {
+      "first_seen": "2026-12-05",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
