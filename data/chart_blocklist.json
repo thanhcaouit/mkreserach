@@ -5995,6 +5995,24 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.fotoable.mergetown": {
+      "first_seen": "2026-12-05",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.nintendo.zaha": {
+      "first_seen": "2026-12-05",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.tapps.roguelike.rpg.cardguardians": {
+      "first_seen": "2026-12-05",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
