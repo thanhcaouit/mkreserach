@@ -5983,6 +5983,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "net.wargaming.wows.blitz": {
+      "first_seen": "2026-12-05",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
