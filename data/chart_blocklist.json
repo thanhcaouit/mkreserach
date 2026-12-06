@@ -6079,6 +6079,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "games.wfs.anothereden": {
+      "first_seen": "2026-12-06",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
