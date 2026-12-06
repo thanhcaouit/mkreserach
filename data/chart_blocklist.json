@@ -6091,6 +6091,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.match.busters.free.gp": {
+      "first_seen": "2026-12-06",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
