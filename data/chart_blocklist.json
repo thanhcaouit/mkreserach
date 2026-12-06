@@ -6043,6 +6043,18 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.masomo.headball2": {
+      "first_seen": "2026-12-06",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.martinmagni.fancade": {
+      "first_seen": "2026-12-06",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
