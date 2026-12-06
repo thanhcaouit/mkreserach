@@ -6073,6 +6073,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.playgendary.tanks": {
+      "first_seen": "2026-12-06",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
