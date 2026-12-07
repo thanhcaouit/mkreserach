@@ -6115,6 +6115,24 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.nexters.herowars": {
+      "first_seen": "2026-12-07",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.bitodd.vortex": {
+      "first_seen": "2026-12-07",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "invaders.os.galaxy.space.shooter.attack.classic": {
+      "first_seen": "2026-12-07",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
