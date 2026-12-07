@@ -6097,6 +6097,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.tripledot.solitaire": {
+      "first_seen": "2026-12-07",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
