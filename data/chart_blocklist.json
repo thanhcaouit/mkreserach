@@ -6109,6 +6109,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.rvappstudios.abc_kids_toddler_tracing_phonics": {
+      "first_seen": "2026-12-07",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
