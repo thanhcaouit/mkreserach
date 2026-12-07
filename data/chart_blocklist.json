@@ -1636,7 +1636,8 @@
     "net.happywit.screw.out.jam": {
       "first_seen": "2026-09-28",
       "sources": [
-        "GAME"
+        "GAME",
+        "GAME_PUZZLE"
       ]
     },
     "net.wooga.junes_journey_hidden_object_mystery_game": {
