@@ -6140,6 +6140,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "mahjong.game.duo.tile.casual": {
+      "first_seen": "2026-12-08",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
