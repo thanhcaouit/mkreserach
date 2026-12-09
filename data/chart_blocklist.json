@@ -6146,6 +6146,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.gameinsight.airport": {
+      "first_seen": "2026-12-09",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
