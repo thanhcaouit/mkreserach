@@ -6453,6 +6453,20 @@
       "suggested_at": "2026-11-06T18:01:08.666439+00:00",
       "mechanic_vi": "Sắp xếp các ô màu để tạo dải màu liên tục và hoàn thành các mẫu.",
       "why_vi": "Mặc dù có nhiều cấp độ, cơ chế dựa trên sắp xếp màu không phù hợp với sở thích tránh puzzle sắp xếp."
+    },
+    "com.curiousmedia.smooshlabs": {
+      "app_id": "com.curiousmedia.smooshlabs",
+      "title": "Smoosh Lab",
+      "title_norm": "smoosh lab",
+      "developer": "Curious  Labs",
+      "installs": "10,000+",
+      "min_installs": 10000,
+      "score": 4.2058825,
+      "url": "https://play.google.com/store/apps/details?id=com.curiousmedia.smooshlabs&hl=en",
+      "message_id": 7208,
+      "suggested_at": "2026-12-10T14:01:02.826848+00:00",
+      "mechanic_vi": "“My name is Lazlo, and I’m in charge here. This is MY game. MY laboratory. MY world. Why are you even looking at this? You can't beat me. I'm better than you. There's no way you can solve my puzzles... No way! Even if yo",
+      "why_vi": "Đã qua bộ lọc: puzzle miễn phí, khoảng 10k–500k lượt tải."
     }
   }
 }
