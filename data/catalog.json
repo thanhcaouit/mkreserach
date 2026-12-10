@@ -6467,6 +6467,20 @@
       "suggested_at": "2026-12-10T14:01:02.826848+00:00",
       "mechanic_vi": "“My name is Lazlo, and I’m in charge here. This is MY game. MY laboratory. MY world. Why are you even looking at this? You can't beat me. I'm better than you. There's no way you can solve my puzzles... No way! Even if yo",
       "why_vi": "Đã qua bộ lọc: puzzle miễn phí, khoảng 10k–500k lượt tải."
+    },
+    "com.curiousmedia.smoosh": {
+      "app_id": "com.curiousmedia.smoosh",
+      "title": "Smoosh!",
+      "title_norm": "smoosh",
+      "developer": "Curious  Labs",
+      "installs": "50,000+",
+      "min_installs": 50000,
+      "score": 3.6451614,
+      "url": "https://play.google.com/store/apps/details?id=com.curiousmedia.smoosh&hl=en",
+      "message_id": 7212,
+      "suggested_at": "2026-12-10T15:00:59.150560+00:00",
+      "mechanic_vi": "Dẫn các Blop tới vị trí đích bằng cách di chuyển và kết hợp chúng.",
+      "why_vi": "Có 180 màn, mỗi màn có mục tiêu rõ ràng và luật duy nhất, phù hợp với sở thích các level có quy tắc đơn giản."
     }
   }
 }
