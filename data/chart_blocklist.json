@@ -6152,6 +6152,30 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.neoludic.tbs": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.pongvn.tg": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.harrowtide.survivor": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.viralapplabs.catsdogs": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
