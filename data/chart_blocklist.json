@@ -6206,6 +6206,48 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.trivia.millionaire.classic": {
+      "first_seen": "2026-12-12",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.playorcas.fairgrounddays": {
+      "first_seen": "2026-12-12",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "deadwall.zombie.tower.defense.survival.td": {
+      "first_seen": "2026-12-12",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.playdead.inside.full": {
+      "first_seen": "2026-12-12",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.mobirate.dacom": {
+      "first_seen": "2026-12-12",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.niceplaygames.PotionCraft": {
+      "first_seen": "2026-12-12",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.rawhand.pixelslash": {
+      "first_seen": "2026-12-12",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
