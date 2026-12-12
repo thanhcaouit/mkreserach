@@ -6188,6 +6188,24 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.sinyee.babybus.marketV": {
+      "first_seen": "2026-12-12",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.wooga.sumikko_jp": {
+      "first_seen": "2026-12-12",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "jp.co.applibot.chiikawapocketgl": {
+      "first_seen": "2026-12-12",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
