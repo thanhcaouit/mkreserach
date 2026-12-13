@@ -6481,6 +6481,20 @@
       "suggested_at": "2026-12-10T15:00:59.150560+00:00",
       "mechanic_vi": "Dẫn các Blop tới vị trí đích bằng cách di chuyển và kết hợp chúng.",
       "why_vi": "Có 180 màn, mỗi màn có mục tiêu rõ ràng và luật duy nhất, phù hợp với sở thích các level có quy tắc đơn giản."
+    },
+    "com.SpaceInch.SayTheSameThing": {
+      "app_id": "com.SpaceInch.SayTheSameThing",
+      "title": "Say the Same Thing",
+      "title_norm": "say the same thing",
+      "developer": "Space Inch, LLC",
+      "installs": "100,000+",
+      "min_installs": 100000,
+      "score": 4.2222223,
+      "url": "https://play.google.com/store/apps/details?id=com.SpaceInch.SayTheSameThing&hl=en",
+      "message_id": 7456,
+      "suggested_at": "2026-12-13T05:00:56.743308+00:00",
+      "mechanic_vi": "From the band OK Go, a totally new kind of word game. It's creative, with no preset answers -- a funny, unpredictable, mind-melding, turn-by-turn game where you have to think like your friends! Say the Same Thing is the ",
+      "why_vi": "Đã qua bộ lọc: puzzle miễn phí, khoảng 10k–500k lượt tải."
     }
   }
 }
