@@ -5922,7 +5922,8 @@
     "com.webyerim.game.word.jam": {
       "first_seen": "2026-12-04",
       "sources": [
-        "GAME_PUZZLE"
+        "GAME_PUZZLE",
+        "GAME"
       ]
     },
     "com.twodesperados.violasquest": {
@@ -6245,6 +6246,36 @@
     },
     "com.rawhand.pixelslash": {
       "first_seen": "2026-12-12",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "bus.sand.fall.jam.loop.traffic.flow": {
+      "first_seen": "2026-12-13",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.zm.shole": {
+      "first_seen": "2026-12-13",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "net.happywit.yarn.out.jam": {
+      "first_seen": "2026-12-13",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.flyingwhalegames.carout": {
+      "first_seen": "2026-12-13",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.fs.block": {
+      "first_seen": "2026-12-13",
       "sources": [
         "GAME"
       ]
