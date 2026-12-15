@@ -6297,6 +6297,18 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.devgame.masha.and.bear.my.friends": {
+      "first_seen": "2026-12-15",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.hidea.cat.magicrecipe": {
+      "first_seen": "2026-12-15",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
