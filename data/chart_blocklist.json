@@ -6285,6 +6285,18 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.QuestLab.DraftWar": {
+      "first_seen": "2026-12-15",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.stove.epic7.google": {
+      "first_seen": "2026-12-15",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
