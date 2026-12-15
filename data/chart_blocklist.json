@@ -6309,6 +6309,18 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.tile.match.blockpuzzle": {
+      "first_seen": "2026-12-15",
+      "sources": [
+        "GAME_PUZZLE"
+      ]
+    },
+    "com.budgestudios.HelloKittyLunchBox": {
+      "first_seen": "2026-12-15",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
