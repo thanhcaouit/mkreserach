@@ -6327,6 +6327,18 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.redcellgames.animalvalley": {
+      "first_seen": "2026-12-16",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.wemadeconnect.abyssclassic": {
+      "first_seen": "2026-12-16",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
