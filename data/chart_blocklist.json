@@ -6321,6 +6321,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.cygames.umamusume": {
+      "first_seen": "2026-12-16",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
