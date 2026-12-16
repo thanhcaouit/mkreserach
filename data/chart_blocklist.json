@@ -6339,6 +6339,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.CircleGames.TidyRoom": {
+      "first_seen": "2026-12-16",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
