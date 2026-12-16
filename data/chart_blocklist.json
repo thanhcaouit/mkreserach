@@ -6343,6 +6343,13 @@
     "com.CircleGames.TidyRoom": {
       "first_seen": "2026-12-16",
       "sources": [
+        "GAME",
+        "GAME_PUZZLE"
+      ]
+    },
+    "com.hg.idlesurvivalciviliz.android": {
+      "first_seen": "2026-12-16",
+      "sources": [
         "GAME"
       ]
     }
