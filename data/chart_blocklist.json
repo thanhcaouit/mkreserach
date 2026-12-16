@@ -6352,6 +6352,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "games.flick.solitaire": {
+      "first_seen": "2026-12-16",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
