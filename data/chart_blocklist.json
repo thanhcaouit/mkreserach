@@ -6370,6 +6370,18 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.gameduell.tarot": {
+      "first_seen": "2026-12-16",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.solitaire.fish.klondike.card.aquarium": {
+      "first_seen": "2026-12-16",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
