@@ -6364,6 +6364,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "orc.horde.survival.tower.defense.td": {
+      "first_seen": "2026-12-16",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
