@@ -6382,6 +6382,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.block.cheer": {
+      "first_seen": "2026-12-17",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
