@@ -6394,6 +6394,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.ea.game.starwarscapital_row": {
+      "first_seen": "2026-12-17",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
