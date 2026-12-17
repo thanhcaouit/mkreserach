@@ -6400,6 +6400,18 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.gurupuzzle.tidy.room.sort.find": {
+      "first_seen": "2026-12-17",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.Zeeppo.Megahjong": {
+      "first_seen": "2026-12-17",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
