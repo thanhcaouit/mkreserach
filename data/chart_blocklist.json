@@ -6424,6 +6424,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "bus.go.car.jam.traffic": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "GAME_PUZZLE"
+      ]
     }
   }
 }
