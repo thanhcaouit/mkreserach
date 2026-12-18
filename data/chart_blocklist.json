@@ -6418,6 +6418,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.aim.racing": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
