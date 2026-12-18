@@ -6412,6 +6412,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "jp.co.imagineer.rilakkuma.farm": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
