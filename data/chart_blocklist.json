@@ -6430,6 +6430,18 @@
       "sources": [
         "GAME_PUZZLE"
       ]
+    },
+    "com.nordcurrent.cruisechefs": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.jackpot.thunder.vegas.slots.game.free": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
