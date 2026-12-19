@@ -6442,6 +6442,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.sinyee.babybus.girlstown": {
+      "first_seen": "2026-12-19",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
