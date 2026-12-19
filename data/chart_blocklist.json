@@ -6448,6 +6448,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "game.mahjong.pair.ten.number": {
+      "first_seen": "2026-12-19",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
