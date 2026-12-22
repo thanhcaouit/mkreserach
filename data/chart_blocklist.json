@@ -6532,6 +6532,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "find.tidy.house.sort.puzzle.game": {
+      "first_seen": "2026-12-22",
+      "sources": [
+        "GAME_PUZZLE"
+      ]
     }
   }
 }
