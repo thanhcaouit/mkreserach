@@ -6562,6 +6562,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.axlebolt.standoff2": {
+      "first_seen": "2026-12-22",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
