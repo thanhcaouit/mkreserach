@@ -6538,6 +6538,12 @@
       "sources": [
         "GAME_PUZZLE"
       ]
+    },
+    "com.miniclip.basketballstars": {
+      "first_seen": "2026-12-22",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
