@@ -6610,6 +6610,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.playkot.adventure": {
+      "first_seen": "2026-12-23",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
