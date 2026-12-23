@@ -6580,6 +6580,36 @@
       "sources": [
         "GAME_PUZZLE"
       ]
+    },
+    "com.gurupuzzle.merge.games.bubbles": {
+      "first_seen": "2026-12-23",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.FreeDust.UnderDark": {
+      "first_seen": "2026-12-23",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.legendofkingdoms.idlerpg.en": {
+      "first_seen": "2026-12-23",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.savysoda.pixelstarships": {
+      "first_seen": "2026-12-23",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.webzen.muidle.google": {
+      "first_seen": "2026-12-23",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
