@@ -6646,6 +6646,18 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.fansipan.monster.slayer.idle.rpg.legends.war.games": {
+      "first_seen": "2026-12-23",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.ujoy.hoc": {
+      "first_seen": "2026-12-23",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
