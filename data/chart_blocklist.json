@@ -6664,6 +6664,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.gurupuzzle.mahjong.sorting.games": {
+      "first_seen": "2026-12-24",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
