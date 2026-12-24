@@ -6658,6 +6658,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.bandainamcoent.gundamblitzorder_ww": {
+      "first_seen": "2026-12-24",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
