@@ -6682,6 +6682,18 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.nebula.splashbuster": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "GAME_PUZZLE"
+      ]
+    },
+    "findy.search.hidden.object": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "GAME_PUZZLE"
+      ]
     }
   }
 }
