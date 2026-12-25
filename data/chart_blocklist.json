@@ -6670,6 +6670,18 @@
       "sources": [
         "GAME"
       ]
+    },
+    "io.voodoo.paper2": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.sniper.shoot.hide.game": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
