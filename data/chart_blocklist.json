@@ -6701,6 +6701,12 @@
       "sources": [
         "GAME_PUZZLE"
       ]
+    },
+    "io.smakapps.guessly": {
+      "first_seen": "2026-12-26",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
