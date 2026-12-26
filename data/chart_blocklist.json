@@ -1092,7 +1092,8 @@
     "water.sort.puzzle.color.sort.games": {
       "first_seen": "2026-09-27",
       "sources": [
-        "GAME_PUZZLE"
+        "GAME_PUZZLE",
+        "GAME"
       ]
     },
     "ball.sort.water.puzzle": {
