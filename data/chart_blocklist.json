@@ -6694,6 +6694,12 @@
       "sources": [
         "GAME_PUZZLE"
       ]
+    },
+    "com.goodjobgames.matchvillains": {
+      "first_seen": "2026-12-26",
+      "sources": [
+        "GAME_PUZZLE"
+      ]
     }
   }
 }
