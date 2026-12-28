@@ -6719,6 +6719,12 @@
       "sources": [
         "GAME_PUZZLE"
       ]
+    },
+    "screw.puzzle.match3.brain.puzz": {
+      "first_seen": "2026-12-28",
+      "sources": [
+        "GAME_PUZZLE"
+      ]
     }
   }
 }
