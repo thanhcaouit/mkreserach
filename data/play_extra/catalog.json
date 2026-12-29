@@ -431,6 +431,18 @@
       "url": "https://play.google.com/store/apps/details?id=com.Wildery.Trainlax&hl=en",
       "message_id": 6655,
       "suggested_at": "2026-12-04T12:01:40.851139+00:00"
+    },
+    "com.UynomApp.SlidingPuzzle": {
+      "app_id": "com.UynomApp.SlidingPuzzle",
+      "title": "Sliding Puzzle Challenge",
+      "title_norm": "sliding puzzle challenge",
+      "developer": "Airecuatro",
+      "installs": "100,000+",
+      "min_installs": 100000,
+      "score": 3.8484848,
+      "url": "https://play.google.com/store/apps/details?id=com.UynomApp.SlidingPuzzle&hl=en",
+      "message_id": 8967,
+      "suggested_at": "2026-12-29T21:02:13.666989+00:00"
     }
   }
 }
