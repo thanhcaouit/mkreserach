@@ -6725,6 +6725,12 @@
       "sources": [
         "GAME_PUZZLE"
       ]
+    },
+    "com.wb.headsup": {
+      "first_seen": "2026-12-29",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
