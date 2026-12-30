@@ -6743,6 +6743,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.more.dayzsurvival.gp": {
+      "first_seen": "2026-12-30",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
