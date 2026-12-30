@@ -6731,6 +6731,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.hybridparking.game": {
+      "first_seen": "2026-12-30",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
