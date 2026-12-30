@@ -443,6 +443,18 @@
       "url": "https://play.google.com/store/apps/details?id=com.UynomApp.SlidingPuzzle&hl=en",
       "message_id": 8967,
       "suggested_at": "2026-12-29T21:02:13.666989+00:00"
+    },
+    "de.softan.slices.splitarea": {
+      "app_id": "de.softan.slices.splitarea",
+      "title": "Split Area: Ball Cutting Game",
+      "title_norm": "split area ball cutting game",
+      "developer": "BrainSoft Apps",
+      "installs": "100,000+",
+      "min_installs": 100000,
+      "score": 3.9054055,
+      "url": "https://play.google.com/store/apps/details?id=de.softan.slices.splitarea&hl=en",
+      "message_id": 9024,
+      "suggested_at": "2026-12-30T11:01:37.560025+00:00"
     }
   }
 }
