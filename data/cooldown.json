@@ -1,1 +1,7 @@
-{}
+{
+  "play": {
+    "until": "2027-01-01T09:00:00+07:00",
+    "reason": "Play bị giới hạn hoặc chặn",
+    "notified": true
+  }
+}
