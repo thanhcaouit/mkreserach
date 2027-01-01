@@ -6792,6 +6792,30 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.snapbreak.doors2": {
+      "first_seen": "2027-01-01",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.lavalabs.horderush": {
+      "first_seen": "2027-01-01",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.farlightgames.pgame.gp": {
+      "first_seen": "2027-01-01",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.levelinfinite.sgameGlobal": {
+      "first_seen": "2027-01-01",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
