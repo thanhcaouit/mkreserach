@@ -6780,6 +6780,18 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.jiwa.kelam.idle.rpg": {
+      "first_seen": "2027-01-01",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.megoogames.loot": {
+      "first_seen": "2027-01-01",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
