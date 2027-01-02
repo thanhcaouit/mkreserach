@@ -6822,6 +6822,18 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.more.lastfortress.gp": {
+      "first_seen": "2027-01-02",
+      "sources": [
+        "GAME"
+      ]
+    },
+    "com.wildsky.wildcastle": {
+      "first_seen": "2027-01-02",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
