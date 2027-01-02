@@ -6834,6 +6834,12 @@
       "sources": [
         "GAME"
       ]
+    },
+    "com.whoyaho.tanghulu": {
+      "first_seen": "2027-01-02",
+      "sources": [
+        "GAME"
+      ]
     }
   }
 }
